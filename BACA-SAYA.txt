@@ -1,0 +1,4 @@
+CARA GUNA
+1. Ekstrak (extract) SEMUA fail dalam ZIP ini ke satu folder.
+2. Klik dua kali fail index.html untuk membukanya dalam Chrome atau Edge.
+Jangan keluarkan index.html seorang diri; ia perlukan fail .js di sebelahnya.
