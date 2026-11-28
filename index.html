@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Penjana Lembaran Kerja Pendidikan Islam KSSR Semakan 2017</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:wght@600;700&display=swap" rel="stylesheet">
+<style id="uicss">
+:root{--bg:#eef2f6;--surface:#ffffff;--ink:#16253b;--muted:#566780;--line:#d3dbe6;--accent:#0b6e5f;--accent-ink:#ffffff;--soft:#e3f2ef;
+--display:'Bricolage Grotesque','Segoe UI',system-ui,sans-serif;--body:'Atkinson Hyperlegible','Segoe UI',system-ui,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.45}
+header.top{padding:20px 16px 8px;max-width:1280px;margin:0 auto}
+header.top h1{font-family:var(--display);font-size:clamp(22px,4vw,30px);margin:0 0 4px;text-wrap:balance}
+header.top p{margin:0;color:var(--muted);max-width:70ch}
+.wrap{max-width:1280px;margin:0 auto;padding:12px 16px 40px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,520px);gap:20px;align-items:start}
+.wrap>.stack{order:2}.wrap>section[aria-label="Pratonton"]{order:1}
+@media (max-width:900px){.wrap{grid-template-columns:minmax(0,1fr)}.wrap>.stack{order:1}.wrap>section[aria-label="Pratonton"]{order:2}}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px}
+.panel h2{font-family:var(--display);font-size:17px;margin:0 0 8px}
+.stack{display:flex;flex-direction:column;gap:14px}
+.tj h3{font-size:14px;margin:12px 0 6px;color:var(--accent)}
+.tj h3:first-child{margin-top:0}
+details.un{border:1px solid var(--line);border-radius:8px;margin-bottom:6px;background:var(--bg)}
+details.un summary{display:flex;gap:8px;align-items:center;padding:8px 10px;cursor:pointer;list-style:none}
+details.un summary::-webkit-details-marker{display:none}
+details.un summary span{flex:1}
+details.un summary em{font-style:normal;font-size:12px;color:var(--muted)}
+label.sp{display:flex;gap:8px;padding:5px 10px 5px 14px;font-size:14px;align-items:flex-start;border-top:1px solid var(--line)}
+input[type=checkbox]{width:18px;height:18px;margin:1px 0 0;accent-color:var(--accent);flex:none}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.btn{font:inherit;font-weight:700;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);padding:9px 14px;border-radius:8px;cursor:pointer;min-height:42px}
+.btn.alt{background:transparent;color:var(--accent)}
+.btn.sm{padding:5px 10px;min-height:32px;font-size:13px}
+.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:8px 10px}
+.fld{display:flex;flex-direction:column;gap:3px;font-size:13px;color:var(--muted)}
+.fld input,.fld select,.fld textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:7px;padding:7px 8px;width:100%}
+.fld textarea{min-height:64px;resize:vertical}
+.jt{border-collapse:collapse;width:100%;font-size:13px}.jt th,.jt td{border:1px solid var(--line);padding:4px 5px;text-align:center}.jt td.s{text-align:left}.jt input{width:48px;font:inherit;padding:3px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);text-align:center}.jt small{color:var(--mute,#777);font-size:11px;display:block}.jt tfoot td{font-weight:700}
+.ws.jm{font-family:"Amiri","Noto Naskh Arabic","Geeza Pro","Segoe UI",serif;line-height:1.95}.ws.jm .opts{direction:rtl}.ws.jm .jmnote{font:12px Arial,sans-serif;direction:ltr;text-align:center;color:#555;border:1px dashed #999;padding:3px;margin-bottom:6px}
+.cnts{display:grid;grid-template-columns:1fr auto;gap:6px 10px;align-items:center;font-size:14px}
+.cnts input{width:64px;font:inherit;padding:5px 6px;border:1px solid var(--line);border-radius:7px;background:var(--bg);color:var(--ink);text-align:center}
+.chk{display:flex;gap:8px;align-items:center;font-size:14px}
+.tabs{display:flex;gap:6px;margin-bottom:10px;flex-wrap:wrap}
+.tab{font:inherit;border:1px solid var(--line);background:var(--surface);color:var(--ink);padding:7px 12px;border-radius:8px;cursor:pointer}
+.tab[aria-selected=true]{background:var(--soft);border-color:var(--accent);font-weight:700}
+.note{font-size:13px;color:var(--muted);margin:6px 0 0}
+.status{font-size:14px;margin:0 0 10px;padding:8px 10px;border-radius:8px;background:var(--soft)}
+.paper{overflow-x:auto}
+
+/* ===== Rupa ceria seperti laman latihan murid ===== */
+:root{--bg:#fff8e7;--surface:#ffffff;--ink:#23304a;--muted:#5d6b86;--line:#f0dfb8;--accent:#12a37f;--accent2:#35c9a2;--soft:#e4f8f1;--sun:#ffc83d;--sky:#4aa8ff;--coral:#ff6b6b;--grape:#8b6cf0;--orange:#ff9a3c;--pink:#ff7ab6;
+--display:'Lexend','Bricolage Grotesque','Segoe UI',system-ui,sans-serif;--body:'Lexend','Atkinson Hyperlegible','Segoe UI',system-ui,sans-serif;--shadow:0 2px 0 rgba(35,48,74,.06),0 10px 24px rgba(35,48,74,.08)}
+body{font-family:var(--body);font-size:15px;background:var(--bg) radial-gradient(#ffe9ae 1.5px,transparent 1.5px) 0 0/26px 26px;color:var(--ink)}
+header.top{padding:0;max-width:none;background:linear-gradient(180deg,#5cc0ff 0%,#9be0ff 70%,#d9f5ff 100%);color:#23304a;position:relative;overflow:hidden;box-shadow:none}
+.topin{max-width:1280px;margin:0 auto;padding:22px 16px 104px;display:flex;gap:14px;align-items:center;flex-wrap:wrap;position:relative;z-index:2}
+.logo{width:58px;height:58px;border-radius:18px;background:#fff;display:grid;place-items:center;flex:none;box-shadow:0 4px 0 #2e8fe0,0 8px 16px rgba(46,143,224,.35);transform:rotate(-6deg)}
+.ttl{flex:1;min-width:240px}
+header.top h1{color:#16345e;font-size:clamp(20px,3.4vw,30px);margin:0;line-height:1.2;text-shadow:0 2px 0 rgba(255,255,255,.7)}
+header.top p{color:#26507f;margin:4px 0 0;font-size:14px;font-weight:500}
+.pills{display:flex;gap:6px;flex-wrap:wrap}.pills span{font-size:12px;font-weight:700;color:#fff;padding:5px 12px;border-radius:999px;box-shadow:0 3px 0 rgba(0,0,0,.15)}
+.pills span:nth-child(1){background:var(--coral)}.pills span:nth-child(2){background:var(--orange)}.pills span:nth-child(3){background:var(--grape)}.pills span:nth-child(4){background:var(--accent)}.pills span:nth-child(5){background:var(--sky);box-shadow:0 3px 0 #2e8fe0}
+.scene{position:absolute;left:0;right:0;bottom:0;height:90px;z-index:1;width:100%}
+.sky{position:absolute;inset:0;z-index:0;pointer-events:none}
+.wrap{counter-reset:step;padding-top:6px;margin-top:-26px;position:relative;z-index:3}
+.panel{border-radius:22px;border:3px solid #fff;box-shadow:var(--shadow);padding:18px;background:var(--surface);position:relative}
+.panel::before{content:"";position:absolute;left:18px;right:18px;top:-3px;height:6px;border-radius:0 0 6px 6px;background:var(--c1,var(--accent))}
+.stack>.panel:nth-child(1){--c1:var(--sky)}.stack>.panel:nth-child(2){--c1:var(--orange)}.stack>.panel:nth-child(3){--c1:var(--pink)}
+.panel h2{display:flex;align-items:center;gap:10px;font-size:18px;margin:4px 0 14px;font-weight:700}
+.panel h2::before{counter-increment:step;content:counter(step);width:34px;height:34px;border-radius:12px;background:var(--c1,var(--accent));color:#fff;font:700 17px var(--display);display:grid;place-items:center;flex:none;box-shadow:0 3px 0 rgba(0,0,0,.18);transform:rotate(-5deg)}
+.tabs#years{background:#fff3cf;padding:5px;border-radius:16px;gap:5px;flex-wrap:nowrap;overflow:hidden;border:2px dashed #f4cf6b}
+.tabs#years .tab{border:0;background:transparent;padding:8px 2px;font-size:13px;text-align:center;border-radius:12px;white-space:nowrap;font-weight:700;color:#8a6a10;flex:1}
+.tabs#years .tab[aria-selected=true]{color:#fff;box-shadow:0 3px 0 rgba(0,0,0,.2);transform:translateY(-1px)}
+.tabs#years .tab:nth-child(1)[aria-selected=true]{background:var(--coral)}.tabs#years .tab:nth-child(2)[aria-selected=true]{background:var(--orange)}.tabs#years .tab:nth-child(3)[aria-selected=true]{background:#e6a800}.tabs#years .tab:nth-child(4)[aria-selected=true]{background:var(--accent)}.tabs#years .tab:nth-child(5)[aria-selected=true]{background:var(--sky)}.tabs#years .tab:nth-child(6)[aria-selected=true]{background:var(--grape)}
+details.un{--bc:var(--accent);border:2px solid #f3e6c3;border-left:8px solid var(--bc);border-radius:16px;background:#fffdf6;margin-bottom:8px;transition:transform .12s,box-shadow .15s}
+details.un:hover{transform:translateY(-1px);box-shadow:0 4px 0 rgba(35,48,74,.06)}
+details.un[open]{background:#fff;border-color:var(--bc);box-shadow:0 5px 0 rgba(35,48,74,.08)}
+details.un[data-b="Al-Quran"]{--bc:#12a37f}details.un[data-b="Hadis"]{--bc:#4aa8ff}details.un[data-b="Akidah"]{--bc:#8b6cf0}details.un[data-b="Ibadah"]{--bc:#ff9a3c}details.un[data-b="Sirah"]{--bc:#ff6b6b}details.un[data-b="Adab"]{--bc:#ff7ab6}details.un[data-b="Jawi"]{--bc:#e6a800}
+details.un summary{padding:11px 12px;position:relative}
+details.un summary b{color:var(--bc)}
+details.un summary::after{content:"";width:9px;height:9px;border-right:3px solid var(--bc);border-bottom:3px solid var(--bc);transform:rotate(45deg);margin-left:4px;transition:transform .15s;flex:none;border-radius:2px}
+details.un[open] summary::after{transform:rotate(-135deg)}
+details.un summary em{background:var(--bc);color:#fff;padding:2px 9px;border-radius:999px;font-weight:700;font-size:11.5px}
+label.sp{border-top:2px dotted #f0e2bb;padding:7px 12px 7px 14px}
+label.sp:hover{background:#fff6dc}
+label.sp b{color:var(--bc)}
+input[type=checkbox]{width:20px;height:20px;accent-color:var(--bc,var(--accent))}
+.btn{font-family:var(--body);border-radius:14px;border:0;background:var(--accent);color:#fff;box-shadow:0 4px 0 #0c7a5e;transition:transform .08s,box-shadow .08s;padding:10px 16px}
+.btn:hover{filter:brightness(1.06)}.btn:active{transform:translateY(3px);box-shadow:0 1px 0 #0c7a5e}
+.btn.alt{background:#fff;color:#0c7a5e;border:2px solid #bfe9dc;box-shadow:0 4px 0 #bfe9dc}
+.btn.alt:active{box-shadow:0 1px 0 #bfe9dc}
+.btn.sm{padding:6px 12px;min-height:34px;font-size:13px;border-radius:12px}
+.cta{position:sticky;bottom:0;z-index:5;padding:14px 10px 10px;margin:0 -6px;background:linear-gradient(to top,#fff3cf 65%,transparent)}
+.cta .btn{flex:1;min-height:52px;font-size:16px}
+#b-gen{background:linear-gradient(180deg,#ffb23d,#ff8a1f);box-shadow:0 5px 0 #d46a00}#b-gen:active{box-shadow:0 1px 0 #d46a00}
+.cnts{background:#fff7e0;padding:12px 14px;border-radius:16px;border:2px dashed #f4cf6b}
+.cnts input,.jt input{border:2px solid #f0dfb8;border-radius:10px;background:#fff;font-weight:700}
+.fld{font-weight:600}.fld input,.fld select,.fld textarea{border-radius:12px;padding:9px 11px;border:2px solid #f0dfb8;background:#fff}
+#jsu-box{background:#e9f6ff;border:2px dashed #9bd2ff;border-radius:16px;padding:12px;margin-top:10px}
+.jt th{background:#d6ecff}.jt th,.jt td{border-color:#b7dcff}
+.toolbar{position:sticky;top:6px;z-index:6;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;background:#fff;border:3px solid #fff;border-radius:20px;padding:8px 10px;margin-bottom:14px;box-shadow:var(--shadow)}
+.toolbar .tabs{margin:0}.acts{display:flex;gap:6px;flex-wrap:wrap}
+.seg{background:#fff3cf;padding:4px;border-radius:14px;gap:4px}
+.seg .tab{border:0;background:transparent;border-radius:11px;font-weight:700;color:#8a6a10;padding:8px 12px}
+.seg .tab[aria-selected=true]{background:var(--sky);color:#fff;box-shadow:0 3px 0 #2e8fe0}
+.status{border-radius:20px;background:#fff;border:3px solid #fff;box-shadow:var(--shadow);padding:12px 16px 12px 52px;font-weight:600;position:relative}
+.status::before{content:"\2605";position:absolute;left:14px;top:50%;transform:translateY(-50%) rotate(-8deg);width:30px;height:30px;border-radius:50%;background:var(--sun);color:#fff;display:grid;place-items:center;font-size:17px;box-shadow:0 3px 0 #d9a200}
+.paper{background:#ffeab0 radial-gradient(circle,#ffd668 1.5px,transparent 1.5px) 0 0/18px 18px;border-radius:24px;padding:20px 12px;border:3px solid #fff;box-shadow:var(--shadow)}
+.ws{border-radius:6px;box-shadow:0 12px 30px rgba(35,48,74,.25)}
+.note{color:var(--muted)}
+@media (max-width:620px){.tabs#years{flex-wrap:wrap}.tabs#years .tab{flex:1 0 30%;padding:8px 2px}}
+[hidden]{display:none!important}
+</style>
+<style id="wscss">
+.ws{background:#fff;color:#111;font-family:Arial,Helvetica,sans-serif;font-size:14.5px;line-height:1.5;padding:28px 32px;max-width:794px;margin:0 auto;border:1px solid #c9c9c9;box-shadow:0 2px 12px rgba(0,0,0,.12)}
+.ws h1{font-size:19px;text-align:center;margin:0;letter-spacing:.3px}
+.ws .sub{text-align:center;font-size:13px;margin:2px 0}
+.ws table{border-collapse:collapse;width:100%}
+.ws table.hd{margin:12px 0}
+.ws table.hd td{border:1px solid #111;padding:6px 8px;font-size:13px}
+.ws h2{font-size:15px;background:#ececec;padding:4px 8px;border-left:4px solid #111;margin:18px 0 4px;break-after:avoid}
+.ws .ins{margin:0 0 6px;font-style:italic;font-size:13px}
+.ws .q{margin:9px 0;display:flex;gap:8px;break-inside:avoid}
+.ws .q .n{min-width:26px;font-weight:700}
+.ws .q .b{flex:1}
+.ws .opts{display:grid;grid-template-columns:1fr 1fr;gap:2px 16px;margin-top:3px}
+.ws .ln{border-bottom:1px solid #555;height:24px;margin-top:2px}
+.ws .tag{font-size:11px;color:#555;border:1px solid #bbb;border-radius:3px;padding:0 4px;margin-left:6px;white-space:nowrap}
+.ws .bank{border:1.5px dashed #111;padding:6px 10px;margin:6px 0 10px;text-align:center;font-weight:700}
+.ws .mt{display:grid;grid-template-columns:1fr 1fr;gap:6px 28px}
+.ws .mt div{padding:3px 0}
+.ws .tf{display:inline-block;border:1px solid #111;border-radius:12px;padding:0 10px;margin-right:6px;font-size:13px}
+.ws .k{margin:6px 0;break-inside:avoid}
+.ws .k ul{margin:2px 0 0 18px;padding:0}
+.ws table.jsu td,.ws table.jsu th{border:1px solid #111;padding:4px 6px;font-size:12.5px;text-align:left;vertical-align:top}
+.ws .foot{margin-top:18px;font-size:12px;color:#444;border-top:1px solid #999;padding-top:6px}
+.ws .miss{color:#a00;font-weight:700}
+.ws .pic{flex:none;border:1px solid #bbb;border-radius:8px;padding:3px;background:#fff;line-height:0}
+.ws svg.art{display:block}
+.ws.bw svg.art{filter:grayscale(1) contrast(1.15)}
+.ws .pm{display:grid;grid-template-columns:repeat(3,1fr);gap:10px 12px}
+.ws .pm .c{border:1px solid #bbb;border-radius:8px;padding:6px;text-align:center;break-inside:avoid}
+.ws .pm .c svg{margin:0 auto}
+.ws .jw{font-family:'Amiri','Scheherazade New','Noto Naskh Arabic',serif;font-size:28px;line-height:1.3;direction:rtl;unicode-bidi:isolate;display:inline-block;min-width:110px;text-align:center}
+.ws .jr{display:grid;grid-template-columns:1fr 1fr;gap:6px 24px}
+.ws .jr .c{display:flex;gap:8px;align-items:center;border-bottom:1px dotted #777;padding:2px 0;break-inside:avoid}
+@media print{.ws{border:0;box-shadow:none}}
+</style>
+</head>
+<body>
+<header class="top">
+  <svg class="sky" viewBox="0 0 1200 160" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <g fill="#fff" opacity=".9"><ellipse cx="170" cy="46" rx="48" ry="14"/><ellipse cx="205" cy="38" rx="32" ry="12"/><ellipse cx="780" cy="30" rx="56" ry="14"/><ellipse cx="822" cy="24" rx="34" ry="12"/><ellipse cx="1060" cy="62" rx="50" ry="13"/></g>
+    <path d="M980 30a22 22 0 1 0 22 30a17 17 0 1 1-22-30z" fill="#ffd94d"/>
+    <g fill="#ffd94d"><path d="M900 40l3 7 8 1-6 5 2 8-7-4-7 4 2-8-6-5 8-1z"/><path d="M1120 28l2 5 6 1-4 4 1 6-5-3-5 3 1-6-4-4 6-1z"/><path d="M640 52l2 5 6 1-4 4 1 6-5-3-5 3 1-6-4-4 6-1z"/></g>
+  </svg>
+  <div class="topin">
+    <div class="logo" aria-hidden="true"><svg viewBox="0 0 48 48" width="40" height="40"><rect x="8" y="9" width="30" height="34" rx="5" fill="#ffc83d"/><rect x="11" y="6" width="30" height="34" rx="5" fill="#fff" stroke="#2e8fe0" stroke-width="2.4"/><path d="M17 16h18M17 22h18M17 28h11" stroke="#4aa8ff" stroke-width="2.6" stroke-linecap="round"/><path d="M33 40l9-9 3 3-9 9-4 1z" fill="#ff6b6b"/><path d="M42 31l3 3" stroke="#23304a" stroke-width="2"/></svg></div>
+    <div class="ttl"><h1>Penjana Lembaran Kerja Pendidikan Islam KSSR Semakan 2017</h1>
+    <p>Pilih unit, tetapkan JSU, tekan jana. Lembaran bergambar dan skema jawapan siap!</p></div>
+    <div class="pills"><span>Tahun 1 hingga 6</span><span>Bergambar</span><span>JSU</span><span>Jawi</span><span>PDF</span></div>
+  </div>
+  <svg class="scene" viewBox="0 0 1200 90" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 60 Q150 20 320 55 T640 50 T960 52 T1200 40 V90 H0z" fill="#8fe0b4"/>
+    <g fill="#12a37f"><rect x="540" y="30" width="120" height="40"/><path d="M552 30a48 48 0 0 1 96 0z"/><rect x="520" y="10" width="14" height="60"/><path d="M527 0l7 10h-14z"/><rect x="666" y="10" width="14" height="60"/><path d="M673 0l7 10h-14z"/><rect x="595" y="44" width="30" height="26" rx="14" fill="#0c7a5e"/></g>
+    <path d="M598 -6a9 9 0 1 0 9 12a7 7 0 1 1-9-12z" fill="#ffd94d" transform="translate(2 -10)"/>
+    <path d="M0 74 Q200 52 420 72 T820 70 T1200 66 V90 H0z" fill="#fff8e7"/>
+  </svg>
+</header>
+
+<main class="wrap">
+<div class="stack">
+  <section class="panel" aria-labelledby="h-sp">
+    <h2 id="h-sp">Pilih tahun dan unit</h2>
+    <div class="tabs" id="years" role="tablist" aria-label="Tahun"></div>
+    <div class="row" style="margin-bottom:10px">
+      <button class="btn alt sm" id="b-all" type="button">Pilih semua</button>
+      <button class="btn alt sm" id="b-none" type="button">Kosongkan</button>
+      <span id="selcount" class="note" style="margin:0"></span>
+    </div>
+    <div id="tree"></div>
+    <p class="note">Kod SP ialah kod dalaman penjana ini, bukan nombor rasmi DSKP. Padankan unit dengan RPT sekolah kamu sebelum mengedarkan lembaran.</p>
+  </section>
+
+  <section class="panel" aria-labelledby="h-jenis">
+    <h2 id="h-jenis">Jenis soalan dan JSU</h2>
+    <div class="cnts">
+      <label for="n-mcq">Objektif (4 pilihan)</label><input id="n-mcq" type="number" min="0" max="200" value="5">
+      <label for="n-pic">Objektif bergambar</label><input id="n-pic" type="number" min="0" max="12" value="4">
+      <label for="n-tf">Betul / Salah</label><input id="n-tf" type="number" min="0" max="20" value="5">
+      <label for="n-fill">Isi tempat kosong</label><input id="n-fill" type="number" min="0" max="20" value="5">
+      <label for="n-match">Padanan (pasangan)</label><input id="n-match" type="number" min="0" max="8" value="4">
+      <label for="n-pm">Padanan bergambar</label><input id="n-pm" type="number" min="0" max="6" value="3">
+      <label for="n-jawi">Jawi (baca dan tulis rumi)</label><input id="n-jawi" type="number" min="0" max="8" value="4">
+      <label for="n-short">Struktur / jawapan pendek</label><input id="n-short" type="number" min="0" max="10" value="3">
+      <label for="n-kbat">KBAT</label><input id="n-kbat" type="number" min="0" max="5" value="1">
+    </div>
+    <div class="row" style="margin-top:12px;align-items:end;gap:8px;flex-wrap:wrap">
+      <div class="fld" style="margin:0"><label for="a-n">Jumlah soalan (JSU automatik)</label><input id="a-n" type="number" min="4" max="200" value="50" style="width:80px;font:inherit;padding:5px 6px;border:1px solid var(--line);border-radius:7px;background:var(--bg);color:var(--ink);text-align:center"></div>
+      <button class="btn sm" id="b-auto" type="button">Tentukan bahagian ikut JSU</button>
+    </div>
+    <p class="note" id="a-msg">Pilih topik (SP), taip jumlah soalan, kemudian tekan butang. Bilangan setiap bahagian dan setiap SP ditentukan automatik, dan boleh diubah selepas itu.</p>
+    <div class="stack" style="gap:6px;margin-top:8px">
+      <label class="chk"><input type="checkbox" id="o-jsu"> <b>Guna JSU:</b> tetapkan bilangan item yang tepat bagi setiap SP</label>
+    </div>
+    <div id="jsu-box" hidden>
+      <p class="note">Isi bilangan item untuk setiap SP. Nombor di bawah setiap lajur ialah jumlah item, dan jumlah ini menggantikan bilangan di atas. Dalam mod JSU, bahagian padanan, Jawi, struktur dan KBAT dimatikan supaya jumlah soalan tepat. Nombor kecil di sebelah kotak ialah maksimum yang ada dalam bank soalan.</p>
+      <div class="row" style="margin:6px 0;gap:6px;flex-wrap:wrap;font-size:13px;align-items:center">Nisbah bahagian (%):
+        <label>Objektif <input id="r-mcq" type="number" min="0" max="100" value="60" style="width:52px"></label>
+        <label>Bergambar <input id="r-pic" type="number" min="0" max="100" value="10" style="width:52px"></label>
+        <label>Betul/Salah <input id="r-tf" type="number" min="0" max="100" value="10" style="width:52px"></label>
+        <label>Isian <input id="r-fill" type="number" min="0" max="100" value="20" style="width:52px"></label>
+      </div>
+      <div class="row" style="margin:6px 0;gap:6px;flex-wrap:wrap;font-size:13px;align-items:center">Nisbah aras (%):
+        <label>Mudah <input id="r-m" type="number" min="0" max="100" value="50" style="width:52px"></label>
+        <label>Sederhana <input id="r-s" type="number" min="0" max="100" value="30" style="width:52px"></label>
+        <label>Sukar <input id="r-k" type="number" min="0" max="100" value="20" style="width:52px"></label>
+      </div>
+      <div class="row" style="margin:6px 0">
+        <button class="btn alt sm" id="b-jsu-eq" type="button">Tentukan semula (ikut nisbah)</button>
+        <button class="btn alt sm" id="b-jsu-0" type="button">Kosongkan</button>
+      </div>
+      <div style="overflow-x:auto"><table class="jt" id="jsu-tbl"></table></div>
+      <p class="note" id="jsu-sum"></p>
+    </div>
+    <div class="fld" style="margin-top:10px"><label for="level">Aras soalan struktur</label>
+      <select id="level"><option value="a">Asas (TP1 hingga TP2)</option><option value="s" selected>Sederhana (TP3 hingga TP4)</option><option value="k">Tinggi (TP5 hingga TP6)</option></select></div>
+    <div class="stack" style="gap:6px;margin-top:10px">
+      <label class="chk"><input type="checkbox" id="o-bank" checked> Senarai jawapan untuk isi tempat kosong</label>
+      <div class="grid2" style="margin:2px 0 4px">
+        <div class="fld"><label for="f-font">Fon lembaran</label><select id="f-font"><option value="Arial,Helvetica,sans-serif" selected>Arial (fon sistem)</option><option value="'Atkinson Hyperlegible',Arial,sans-serif">Atkinson Hyperlegible (jelas)</option><option value="'Lexend',Arial,sans-serif">Lexend (mudah dibaca)</option><option value="'Open Sans',Arial,sans-serif">Open Sans</option><option value="Verdana,Geneva,sans-serif">Verdana (fon sistem)</option></select></div>
+        <div class="fld"><label for="f-size">Saiz tulisan</label><select id="f-size"><option value="13px">Kecil</option><option value="14.5px" selected>Biasa</option><option value="16px">Besar</option><option value="18px">Lebih besar</option></select></div>
+      </div>
+      <label class="chk"><input type="checkbox" id="o-bw"> Ilustrasi hitam putih (jimat dakwat)</label>
+      <label class="chk"><input type="checkbox" id="o-jawi"> Lembaran dalam Jawi (draf, guru perlu semak ejaan)</label>
+      <label class="chk"><input type="checkbox" id="o-tag"> Papar kod SP pada lembaran murid</label>
+    </div>
+  </section>
+
+  <section class="panel" aria-labelledby="h-info">
+    <h2 id="h-info">Maklumat kepala kertas</h2>
+    <div class="grid2">
+      <div class="fld"><label for="i-school">Nama sekolah</label><input id="i-school" placeholder="SK ..."></div>
+      <div class="fld"><label for="i-guru">Nama guru</label><input id="i-guru"></div>
+      <div class="fld"><label for="i-kelas">Kelas</label><input id="i-kelas" placeholder="4 ..."></div>
+      <div class="fld"><label for="i-minggu">Minggu RPT</label><input id="i-minggu" placeholder="cth. Minggu 3"></div>
+    </div>
+    <div class="fld" style="margin-top:8px"><label for="i-extra">Soalan tambahan sendiri (satu soalan setiap baris)</label><textarea id="i-extra" placeholder="Soalan tambahan daripada guru"></textarea></div>
+  </section>
+
+  <div class="row cta">
+    <button class="btn" id="b-gen" type="button">Jana lembaran kerja</button>
+    <button class="btn alt" id="b-reshuffle" type="button">Jana soalan lain</button>
+  </div>
+</div>
+
+<section aria-label="Pratonton">
+  <div id="status" class="status" role="status"></div>
+  <div class="toolbar">
+   <div class="tabs seg" role="tablist">
+    <button class="tab" role="tab" id="t-sheet" aria-selected="true" type="button">Lembaran murid</button>
+    <button class="tab" role="tab" id="t-key" aria-selected="false" type="button">Skema jawapan dan JSU</button>
+   </div>
+   <div class="acts">
+    <button class="btn alt sm" id="b-copy" type="button">Salin teks</button>
+    <button class="btn sm" id="b-dl" type="button" hidden>Muat turun (sedia cetak)</button>
+    <button class="btn sm" id="b-pdf" type="button" hidden>Jana PDF (halaman semasa)</button>
+   </div>
+  </div>
+  <p class="note" id="msg" style="margin:0 0 8px"></p>
+  <div class="paper"><div id="sheet" class="ws"></div><div id="key" class="ws" hidden></div></div>
+</section>
+</main>
+
+<script src="fonts.js"></script>
+<script src="art.js"></script>
+<script src="jawi_dict.js"></script><script src="jawi.js"></script>
+<script src="data1.js"></script>
+<script src="t2.js"></script><script src="t3.js"></script><script src="t4.js"></script><script src="t5.js"></script><script src="t6.js"></script>
+<script>
+(function(){
+"use strict";
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const YR={1:'Tahun 1',2:'Tahun 2',3:'Tahun 3',4:'Tahun 4',5:'Tahun 5',6:'Tahun 6'};
+const LET='ABCDEFGH';
+
+/* Indeks SP: kunci = idUnit#indeks, kod dalaman = idUnit.n */
+const SPI={},ORDER=[],UN={};
+DATA.forEach(u=>{UN[u.id]=u;u.sp.forEach((t,i)=>{const k=u.id+'#'+i;SPI[k]={key:k,code:u.id+'.'+(i+1),text:t,unit:u.id,y:u.y,i:i};ORDER.push(k)})});
+
+const VB=[['Mengenal pasti','Kenal pasti'],['Menyenaraikan','Senaraikan'],['Menyatakan','Nyatakan'],['Menjelaskan','Jelaskan'],['Menghuraikan','Huraikan'],['Menerangkan','Terangkan'],['Membezakan','Bezakan'],['Membandingkan','Bandingkan'],['Menunjukkan','Tunjukkan'],['Menamakan','Namakan'],['Membaca','Baca'],['Menyebut','Sebut'],['Mengamalkan','Nyatakan cara mengamalkan'],['Mencontohi','Nyatakan cara mencontohi'],['Menulis','Tulis'],['Mengenali','Kenali']];
+const imp=t=>{t=t.replace(/\.$/,'');if(/^(Nyatakan|Terangkan|Jelaskan|Huraikan|Senaraikan|Bezakan|Namakan|Kenali|Bandingkan|Tunjukkan|Baca|Sebut|Tulis)\b/.test(t))return t+'.';for(const [m,i] of VB){if(t.startsWith(m+' '))return i+t.slice(m.length)+'.'}return 'Jelaskan '+t.charAt(0).toLowerCase()+t.slice(1)+'.'};
+
+let R=Math.random;
+const mk=s=>()=>{s|=0;s=s+0x6D2B79F5|0;let t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
+const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(R()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const spread=items=>{const g={};items.forEach(i=>(g[i.sp]=g[i.sp]||[]).push(i));const ks=shuf(Object.keys(g));ks.forEach(k=>g[k]=shuf(g[k]));const out=[];let more=true;while(more){more=false;ks.forEach(k=>{if(g[k].length){out.push(g[k].shift());more=true}})}return out};
+const blank=(s,w)=>esc(s).replace('___',w);
+
+const AR=/[؀-ۿ]+(?:[ ؀-ۿ]*[؀-ۿ])?/g;
+const H=s=>esc(s).replace(AR,m=>'<span class="jw" dir="rtl" lang="ar">'+m+'</span>');
+const full=(s,w)=>H(s).replace('___',H(w));
+const uniq=a=>{const o=[];a.forEach(x=>{if(o.indexOf(x)<0)o.push(x)});return o};
+
+const poolFor=k=>{const pool=[];{const s=SPI[k],u=UN[s.unit];
+  const allF=u.f.map(x=>({s:x[1],a:x[2],d:x[3].split('|')}));
+  u.f.forEach((x,fi)=>{if(x[0]!==s.i)return;
+    const f=allF[fi],others=allF.filter((y,j)=>j!==fi);
+    const ds=f.d;
+    /* V1 isian objektif */
+    pool.push({sp:k,st:blank(f.s,'<b>__________</b>'),o:uniq([f.a].concat(ds)).map(H),a:H(f.a),ak:esc(f.a),lv:'m'});
+    /* V2 pernyataan betul */
+    pool.push({sp:k,st:'Pilih pernyataan yang <b>BETUL</b>.',o:uniq([full(f.s,f.a)].concat(ds.slice(0,3).map(d=>full(f.s,d)))),a:full(f.s,f.a),ak:esc(f.a),lv:'m'});
+    /* V6-V7 satu pernyataan betul, tiga pernyataan salah */
+    if(others.length>=3)[0,1].forEach(vi=>{pool.push({sp:k,st:vi?'Antara berikut, pernyataan yang <b>BETUL</b> ialah ...':'Manakah pernyataan yang <b>BETUL</b>?',o:uniq([full(f.s,f.a)].concat(shuf(others).slice(0,3).map(y=>full(y.s,y.d[vi%y.d.length])))),a:full(f.s,f.a),ak:esc(f.a),lv:'s'})});
+    /* V3-V5 soalan TIDAK / BUKAN / KECUALI */
+    if(others.length>=3){
+      const W=['Pernyataan manakah <b>TIDAK</b> benar?','Antara pernyataan berikut, yang <b>BUKAN</b> fakta yang betul ialah ...','Semua pernyataan berikut benar <b>KECUALI</b> ...'];
+      W.forEach((w,vi)=>{const bad=full(f.s,ds[vi%ds.length]);const tr=shuf(others).slice(0,3).map(y=>full(y.s,y.a));
+        pool.push({sp:k,st:w,o:uniq([bad].concat(tr)),a:bad,ak:'Pernyataan salah. Yang betul: '+full(f.s,f.a),lv:'k'})})}});
+  const P=u.pr.map(x=>({k:x[1],v:x[2]}));
+  u.pr.forEach(x=>{if(x[0]!==s.i)return;const p={k:x[1],v:x[2]};
+    const ov=uniq(P.filter(y=>y.k!==p.k&&y.v!==p.v).map(y=>y.v)),ok=uniq(P.filter(y=>y.k!==p.k&&y.v!==p.v).map(y=>y.k));
+    if(ov.length>=3)pool.push({sp:k,st:'Padanan yang betul bagi <b>'+H(p.k)+'</b> ialah ...',o:uniq([p.v].concat(shuf(ov).slice(0,3))).map(H),a:H(p.v),ak:esc(p.v),lv:'m'});
+    if(ok.length>=3)pool.push({sp:k,st:'<b>'+H(p.v)+'</b> berkaitan dengan ...',o:uniq([p.k].concat(shuf(ok).slice(0,3))).map(H),a:H(p.k),ak:esc(p.k),lv:'s'});
+    const tru=P.filter(y=>y.k!==p.k);
+    const fv=ov.length?shuf(ov)[0]:null;
+    if(tru.length>=3&&fv)['Antara padanan berikut, yang <b>BUKAN</b> padanan yang betul ialah ...','Padanan manakah <b>TIDAK</b> betul?'].forEach(w=>{
+      const bad=H(p.k)+' &rarr; '+H(fv);const t3=shuf(tru).slice(0,3).map(y=>H(y.k)+' &rarr; '+H(y.v));
+      pool.push({sp:k,st:w,o:uniq([bad].concat(t3)),a:bad,ak:'Padanan salah. Yang betul: '+H(p.k)+' &rarr; '+H(p.v),lv:'k'})})});
+  const J=u.j.map(x=>({j:x[1],r:x[2]}));
+  u.j.forEach(x=>{if(x[0]!==s.i)return;const e={j:x[1],r:x[2]};
+    const oj=J.filter(y=>y.j!==e.j&&y.r!==e.r);
+    if(oj.length>=3){
+      pool.push({sp:k,st:'Bacaan Rumi bagi perkataan <span class="jw" dir="rtl" lang="ar">'+esc(e.j)+'</span> ialah ...',o:uniq([e.r].concat(shuf(oj).slice(0,3).map(y=>y.r))).map(esc),a:esc(e.r),ak:esc(e.r),lv:'m'});
+      pool.push({sp:k,st:'Perkataan Jawi bagi <b>'+esc(e.r)+'</b> ialah ...',o:uniq([e.j].concat(shuf(oj).slice(0,3).map(y=>y.j))).map(m=>'<span class="jw" dir="rtl" lang="ar">'+esc(m)+'</span>'),a:'<span class="jw" dir="rtl" lang="ar">'+esc(e.j)+'</span>',ak:esc(e.j),lv:'s'})}})
+}
+return pool};
+
+function build(c){
+  R=mk(c.seed);
+  const sel=ORDER.filter(k=>c.sps.has(k));
+  const facts=[],pics=[],pairs=[],jawi=[],kq=[];
+  sel.forEach(k=>{const s=SPI[k],u=UN[s.unit];
+    u.f.forEach(x=>{if(x[0]===s.i)facts.push({sp:k,s:x[1],a:x[2],d:x[3].split('|')})});
+    u.p.forEach(x=>{if(x[0]===s.i&&window.ART&&ART[x[1]])pics.push({sp:k,art:x[1],q:x[2],a:x[3],d:x[4].split('|')})});
+    u.pr.forEach(x=>{if(x[0]===s.i)pairs.push({sp:k,k:x[1],v:x[2]})});
+    u.j.forEach(x=>{if(x[0]===s.i)jawi.push({sp:k,j:x[1],r:x[2]})});
+    u.k.forEach(x=>{if(x[0]===s.i)kq.push({sp:k,q:x[1],a:x[2]})});
+  });
+  const order=spread(facts);let ptr=0;
+  const take=n=>{n=Math.min(n,order.length);const r=[];for(let i=0;i<n;i++){r.push(order[ptr%order.length]);ptr++}return r};
+  let num=0;const cov={};const lvl={};const reg=(k,q,l)=>{(cov[k]=cov[k]||[]).push(q);l=l||'m';lvl[k]=lvl[k]||{m:[],s:[],k:[]};lvl[k][l].push(q)};
+  const code=k=>SPI[k].code;
+  const tag=k=>c.tag?'<span class="tag">'+code(k)+'</span>':'';
+  const ktag=k=>'<span class="tag">'+code(k)+'</span>';
+  const factsOf=k=>facts.filter(x=>x.sp===k).slice(0,3).map(x=>'<li>'+blank(x.s,'<b>'+esc(x.a)+'</b>')+'</li>').join('');
+  const secs=[],keys=[];let letter=0,total=0;const notes=[];
+  const L=()=>LET[letter++];
+  const lines=n=>'<div class="ln"></div>'.repeat(n);
+  const pic=(art,label,size)=>'<div class="pic">'+artSvg(art,label,size||92)+'</div>';
+
+  const pool=[];sel.forEach(k=>poolFor(k).forEach(x=>pool.push(x)));
+  const J=c.jsu||null;
+  const qof=(k,t)=>J?(+(J[k]&&J[k][t])||0):0;
+  const pick=(arr,t,label,lf)=>{let miss=0;const out=[];sel.forEach(k=>{const q=qof(k,t);if(!q)return;const g=shuf(arr.filter(x=>x.sp===k&&(!lf||x.lv===lf)));if(g.length<q)miss+=q-g.length;g.slice(0,q).forEach(x=>out.push(x))});if(miss)notes.push(label+': '+miss+' item tidak cukup dalam bank bagi SP yang dipilih.');return out};
+  const mpool=spread(pool);
+  if(c.n.mcq>0&&mpool.length){
+    const it=J?pick(pool,'mcqm','Objektif','m').concat(pick(pool,'mcqs','Objektif','s'),pick(pool,'mcqk','Objektif','k')):mpool.slice(0,c.n.mcq);const l=L();let b='',k='';
+    it.forEach(x=>{num++;reg(x.sp,num,x.lv);const o=shuf(x.o);const ans=LET[o.indexOf(x.a)];
+      b+='<div class="q"><span class="n">'+num+'.</span><div class="b">'+x.st+tag(x.sp)+'<div class="opts"'+(o.some(t=>t.length>60)?' style="grid-template-columns:1fr"':'')+'>'+o.map((t,i)=>'<div>'+LET[i]+'. '+t+'</div>').join('')+'</div></div></div>';
+      k+='<div class="k"><b>'+num+'.</b> '+ans+' ('+x.ak+') '+ktag(x.sp)+'</div>'});
+    total+=it.length;
+    secs.push('<h2>Bahagian '+l+': Objektif ('+it.length+' markah)</h2><p class="ins">Pilih jawapan yang betul. Bulatkan huruf jawapan.</p>'+b);
+    keys.push('<h2>Bahagian '+l+'</h2>'+k);
+    if(!J&&it.length<c.n.mcq)notes.push('Objektif: bank soalan bagi pilihan ini hanya '+it.length+' soalan. Pilih lebih banyak SP atau unit.')}
+  else if(c.n.mcq>0)notes.push('Tiada soalan objektif bagi pilihan ini.');
+
+  if(c.n.pic>0&&pics.length){
+    const it=J?pick(pics,'pic','Bergambar'):spread(pics).slice(0,c.n.pic);const l=L();let b='',k='';
+    it.forEach(x=>{num++;reg(x.sp,num,'m');const o=shuf([x.a].concat(x.d));const ans=LET[o.indexOf(x.a)];
+      b+='<div class="q"><span class="n">'+num+'.</span>'+pic(x.art,x.a==='x'?'':'Ilustrasi soalan '+num,96)+'<div class="b">'+esc(x.q).replace('...','______')+tag(x.sp)+'<div class="opts">'+o.map((t,i)=>'<div>'+LET[i]+'. '+esc(t)+'</div>').join('')+'</div></div></div>';
+      k+='<div class="k"><b>'+num+'.</b> '+ans+' ('+esc(x.a)+') '+ktag(x.sp)+'</div>'});
+    total+=it.length;
+    secs.push('<h2>Bahagian '+l+': Objektif Bergambar ('+it.length+' markah)</h2><p class="ins">Perhatikan gambar, kemudian bulatkan jawapan yang betul.</p>'+b);
+    keys.push('<h2>Bahagian '+l+'</h2>'+k);
+    if(!J&&it.length<c.n.pic)notes.push('Bergambar: hanya '+it.length+' soalan tersedia bagi unit yang dipilih.')}
+  else if(c.n.pic>0)notes.push('Tiada soalan bergambar bagi pilihan ini.');
+
+  if(c.n.tf>0&&order.length){
+    const it=J?pick(facts,'tf','Betul/Salah'):take(c.n.tf);const l=L();let b='',k='';
+    it.forEach(x=>{num++;reg(x.sp,num,'m');const t=R()<0.5;const w=t?x.a:x.d[Math.floor(R()*x.d.length)];
+      b+='<div class="q"><span class="n">'+num+'.</span><div class="b">'+blank(x.s,'<b>'+esc(w)+'</b>')+tag(x.sp)+'<div style="margin-top:3px"><span class="tf">BETUL</span><span class="tf">SALAH</span></div></div></div>';
+      k+='<div class="k"><b>'+num+'.</b> '+(t?'BETUL':'SALAH. Pernyataan yang betul: '+blank(x.s,'<b>'+esc(x.a)+'</b>'))+' '+ktag(x.sp)+'</div>'});
+    total+=it.length;
+    secs.push('<h2>Bahagian '+l+': Betul atau Salah ('+it.length+' markah)</h2><p class="ins">Bulatkan BETUL atau SALAH bagi setiap pernyataan.</p>'+b);
+    keys.push('<h2>Bahagian '+l+'</h2>'+k)}
+
+  if(c.n.fill>0&&order.length){
+    const it=J?pick(facts,'fill','Isi tempat kosong'):take(c.n.fill);const l=L();let b='',k='';
+    it.forEach(x=>{num++;reg(x.sp,num,'s');
+      b+='<div class="q"><span class="n">'+num+'.</span><div class="b">'+blank(x.s,'<span style="display:inline-block;min-width:130px;border-bottom:1px solid #111">&nbsp;</span>')+tag(x.sp)+'</div></div>';
+      k+='<div class="k"><b>'+num+'.</b> '+esc(x.a)+' '+ktag(x.sp)+'</div>'});
+    total+=it.length;
+    const bank=c.bank?'<div class="bank">'+shuf(it.map(x=>x.a)).map(esc).join(' &nbsp;|&nbsp; ')+'</div>':'';
+    secs.push('<h2>Bahagian '+l+': Isi Tempat Kosong ('+it.length+' markah)</h2><p class="ins">Lengkapkan setiap ayat dengan jawapan yang betul.</p>'+bank+b);
+    keys.push('<h2>Bahagian '+l+'</h2>'+k)}
+
+  if(c.n.match>0&&pairs.length>=2){
+    const it=spread(pairs).slice(0,c.n.match);const l=L();const rv=shuf(it.map((x,i)=>i));
+    const start=num+1;let left='',right='',k='';
+    it.forEach(x=>{num++;reg(x.sp,num,'m');left+='<div><b>'+num+'.</b> '+esc(x.k)+' ______'+tag(x.sp)+'</div>'});
+    rv.forEach((idx,pos)=>{right+='<div>'+LET[pos]+'. '+esc(it[idx].v)+'</div>'});
+    it.forEach((x,i)=>{k+='<div class="k"><b>'+(start+i)+'.</b> '+LET[rv.indexOf(i)]+' ('+esc(x.v)+') '+ktag(x.sp)+'</div>'});
+    total+=it.length;
+    secs.push('<h2>Bahagian '+l+': Padanan ('+it.length+' markah)</h2><p class="ins">Padankan perkara di sebelah kanan dengan huruf jawapan yang betul di sebelah kanan. Tulis huruf pada petak.</p><div class="mt"><div>'+left+'</div><div>'+right+'</div></div>');
+    keys.push('<h2>Bahagian '+l+'</h2>'+k);
+    if(it.length<c.n.match)notes.push('Padanan: hanya '+it.length+' pasangan tersedia.')}
+
+  if(c.n.pm>0&&pics.length>=2){
+    const seen=new Set();const uniq=spread(pics).filter(x=>{if(seen.has(x.art))return false;seen.add(x.art);return true}).slice(0,c.n.pm);
+    if(uniq.length>=2){
+      const l=L();const rv=shuf(uniq.map((x,i)=>i));let g='',lst='',k='';
+      uniq.forEach((x,i)=>{num++;reg(x.sp,num,'m');g+='<div class="c"><b>'+num+'.</b>'+pic(x.art,'Gambar '+num,80)+'<div>Jawapan: [ &nbsp;&nbsp; ]</div></div>'});
+      const start=num-uniq.length+1;
+      rv.forEach((idx,pos)=>{lst+='<div>'+LET[pos]+'. '+esc(uniq[idx].a)+'</div>'});
+      uniq.forEach((x,i)=>{k+='<div class="k"><b>'+(start+i)+'.</b> '+LET[rv.indexOf(i)]+' ('+esc(x.a)+') '+ktag(x.sp)+'</div>'});
+      total+=uniq.length;
+      secs.push('<h2>Bahagian '+l+': Padanan Bergambar ('+uniq.length+' markah)</h2><p class="ins">Padankan setiap gambar dengan nama yang betul. Tulis huruf dalam kurungan.</p><div class="pm">'+g+'</div><div class="bank" style="margin-top:8px;text-align:left"><div class="mt">'+lst+'</div></div>');
+      keys.push('<h2>Bahagian '+l+'</h2>'+k)}}
+
+  if(c.n.jawi>0&&jawi.length){
+    const it=spread(jawi).slice(0,c.n.jawi);const l=L();let b='',k='';
+    it.forEach(x=>{num++;reg(x.sp,num,'m');
+      b+='<div class="c"><b>'+num+'.</b> <span class="jw" dir="rtl" lang="ar">'+esc(x.j)+'</span><span>Rumi: ____________</span>'+tag(x.sp)+'</div>';
+      k+='<div class="k"><b>'+num+'.</b> '+esc(x.r)+' '+ktag(x.sp)+'</div>'});
+    total+=it.length;
+    secs.push('<h2>Bahagian '+l+': Jawi ('+it.length+' markah)</h2><p class="ins">Baca perkataan Jawi dan tulis dalam tulisan Rumi.</p><div class="jr">'+b+'</div>');
+    keys.push('<h2>Bahagian '+l+'</h2>'+k)}
+
+  const lv={a:['TP1 hingga TP2',''],s:['TP3 hingga TP4',' Sokong jawapan kamu dengan satu contoh atau sebab.'],k:['TP5 hingga TP6',' Berikan dua sebab untuk menyokong jawapan kamu.']}[c.level];
+  const nonJ=sel.filter(k=>UN[SPI[k].unit].b!=='Jawi');
+  if(c.n.short>0&&sel.length){
+    const used=new Set();const out=[];
+    shuf(kq).forEach(x=>{if(out.length<c.n.short){out.push({sp:x.sp,q:x.q,a:x.a,own:true});used.add(x.sp)}});
+    shuf(nonJ.length?nonJ:sel).forEach(k=>{if(out.length<c.n.short&&!used.has(k)){out.push({sp:k,q:imp(SPI[k].text)+lv[1],gen:true});used.add(k)}});
+    const l=L();let b='',k='';
+    out.forEach(x=>{num++;reg(x.sp,num,'s');
+      b+='<div class="q"><span class="n">'+num+'.</span><div class="b">'+esc(x.q)+tag(x.sp)+lines(c.level==='a'?2:3)+'</div></div>';
+      const fl=factsOf(x.sp);
+      k+='<div class="k"><b>'+num+'.</b> '+ktag(x.sp)+' ('+lv[0]+') '+(x.own?'Skema: '+esc(x.a):(fl?'Rujukan jawapan:<ul>'+fl+'</ul>':'Terima jawapan yang selari dengan SP dalam buku teks.'))+'</div>'});
+    total+=out.length*2;
+    secs.push('<h2>Bahagian '+l+': Struktur ('+out.length*2+' markah)</h2><p class="ins">Jawab semua soalan. Setiap soalan 2 markah.</p>'+b);
+    keys.push('<h2>Bahagian '+l+'</h2>'+k+'<div class="k">Beri 1 markah untuk isi pokok dan 1 markah untuk huraian atau contoh.</div>');
+    if(out.length<c.n.short)notes.push('Struktur: hanya '+out.length+' soalan tersedia.')}
+
+  if(c.n.kbat>0&&sel.length){
+    const it=shuf(nonJ.length?nonJ:sel).slice(0,c.n.kbat);const l=L();let b='',k='';
+    it.forEach(sp=>{num++;reg(sp,num,'k');
+      const q='Fikirkan secara kritis. '+imp(SPI[sp].text)+' Berikan dua alasan dan satu cara kamu mengamalkannya.';
+      b+='<div class="q"><span class="n">'+num+'.</span><div class="b">'+esc(q)+tag(sp)+lines(4)+'</div></div>';
+      const fl=factsOf(sp);k+='<div class="k"><b>'+num+'.</b> '+ktag(sp)+' (TP5 hingga TP6) Terima jawapan munasabah yang disokong alasan. '+(fl?'Fakta rujukan:<ul>'+fl+'</ul>':'')+'</div>'});
+    total+=it.length*3;
+    secs.push('<h2>Bahagian '+l+': Kemahiran Berfikir Aras Tinggi ('+it.length*3+' markah)</h2><p class="ins">Jawab dengan idea kamu sendiri. Setiap soalan 3 markah.</p>'+b);
+    keys.push('<h2>Bahagian '+l+'</h2>'+k+'<div class="k">Markah: 1 untuk setiap alasan atau cara yang sesuai, maksimum 3.</div>')}
+
+  const extra=c.extra.split('\n').map(s=>s.trim()).filter(Boolean);
+  if(extra.length){
+    const l=L();let b='',k='';
+    extra.forEach(q=>{num++;b+='<div class="q"><span class="n">'+num+'.</span><div class="b">'+esc(q)+lines(2)+'</div></div>';k+='<div class="k"><b>'+num+'.</b> Jawapan mengikut pertimbangan guru.</div>'});
+    total+=extra.length*2;
+    secs.push('<h2>Bahagian '+l+': Soalan Tambahan ('+extra.length*2+' markah)</h2>'+b);keys.push('<h2>Bahagian '+l+'</h2>'+k)}
+
+  const units=[...new Set(sel.map(k=>SPI[k].unit))];
+  const yr=sel.length?SPI[sel[0]].y:1;
+  const unTxt=units.map(u=>UN[u].b+': '+UN[u].t).join('; ');
+  const school=c.school?esc(c.school.toUpperCase()):'SEKOLAH KEBANGSAAN ______________________';
+  const meta=[c.guru?'Guru: '+esc(c.guru):'',c.minggu?'RPT: '+esc(c.minggu):''].filter(Boolean).join(' &nbsp;|&nbsp; ');
+  const head=t=>'<h1>'+school+'</h1><h1>'+t+'</h1><div class="sub">Unit: '+esc(unTxt)+'</div>'+(meta?'<div class="sub">'+meta+'</div>':'');
+  const hd='<table class="hd"><tr><td style="width:50%">Nama: </td><td>Kelas: '+esc(c.kelas)+'</td><td>Tarikh: </td><td>Markah: &nbsp;&nbsp;&nbsp;/ '+total+'</td></tr></table>';
+  const sheet=head('LEMBARAN KERJA PENDIDIKAN ISLAM TAHUN '+yr)+hd+secs.join('')+'<div class="foot">Jumlah markah: '+total+' &nbsp;|&nbsp; Jumlah soalan: '+num+'</div>';
+
+  const covered=sel.filter(k=>cov[k]),missing=sel.filter(k=>!cov[k]);
+  const tl={m:0,s:0,k:0};
+  const jrow=k=>{const v=lvl[k]||{m:[],s:[],k:[]};['m','s','k'].forEach(x=>tl[x]+=v[x].length);const n=v.m.length+v.s.length+v.k.length;
+    return '<tr><td>'+code(k)+'</td><td>'+esc(SPI[k].text)+'</td>'+['m','s','k'].map(x=>'<td>'+(v[x].length?v[x].join(', '):'-')+'</td>').join('')+'<td>'+(n||'<span class="miss">0</span>')+'</td></tr>'};
+  const jrows=sel.map(jrow).join('');const tt=tl.m+tl.s+tl.k;const pc=x=>tt?Math.round(tl[x]*100/tt)+'%':'0%';
+  const jsu='<h2>Jadual Spesifikasi Ujian</h2><table class="jsu"><tr><th style="width:62px">SP</th><th>Standard Pembelajaran</th><th style="width:70px">Mudah</th><th style="width:70px">Sederhana</th><th style="width:70px">Sukar</th><th style="width:46px">Jum.</th></tr>'+jrows+'<tr><td colspan="2"><b>Jumlah item</b></td><td><b>'+tl.m+'</b> ('+pc('m')+')</td><td><b>'+tl.s+'</b> ('+pc('s')+')</td><td><b>'+tl.k+'</b> ('+pc('k')+')</td><td><b>'+tt+'</b></td></tr></table><div class="foot">Aras: Mudah = mengingat fakta; Sederhana = memilih pernyataan betul atau mengisi jawapan sendiri; Sukar = soalan bernegatif (TIDAK, BUKAN, KECUALI). Sel menunjukkan nombor soalan.</div>'
+    +'<div class="foot">SP dilitupi: '+covered.length+' daripada '+sel.length+'.'+(missing.length?' SP tanpa soalan: <span class="miss">'+missing.map(code).join(', ')+'</span>. Tambah bilangan soalan atau gunakan soalan tambahan sendiri.':'')+'</div>';
+  const key=head('SKEMA JAWAPAN')+'<div class="sub">Lembaran Kerja Pendidikan Islam Tahun '+yr+' &nbsp;|&nbsp; Jumlah markah: '+total+'</div>'+keys.join('')+jsu;
+  return {yr,sheet,key,total,num,sel:sel.length,covered:covered.length,notes};
+}
+
+/* ===== Antara muka ===== */
+const years=[1,2,3,4,5,6];
+$('years').innerHTML=years.map(y=>'<button class="tab" role="tab" data-y="'+y+'" aria-selected="'+(y===1)+'" type="button">Tahun '+y+'</button>').join('');
+const tree=$('tree');
+tree.innerHTML=years.map(y=>'<section class="tj" data-y="'+y+'">'+DATA.filter(u=>u.y===y).map(u=>'<details class="un" data-b="'+esc(u.b)+'" data-u="'+u.id+'"><summary><input type="checkbox" class="uc" data-u="'+u.id+'" aria-label="Pilih semua SP unit '+esc(u.t)+'"><span><b>'+esc(u.b)+':</b> '+esc(u.t)+'</span><em id="cnt-'+u.id.replace(/\./g,'_')+'"></em></summary>'+u.sp.map((t,i)=>'<label class="sp"><input type="checkbox" class="sc" value="'+u.id+'#'+i+'" data-u="'+u.id+'"><span><b>'+u.id+'.'+(i+1)+'</b> '+esc(t)+'</span></label>').join('')+'</details>').join('')+'</section>').join('');
+
+function sync(){
+  let all=0;
+  DATA.forEach(u=>{const s=[...tree.querySelectorAll('.sc[data-u="'+u.id+'"]')];const n=s.filter(e=>e.checked).length;all+=n;
+    const uc=tree.querySelector('.uc[data-u="'+u.id+'"]');uc.checked=n===s.length;uc.indeterminate=n>0&&n<s.length;
+    $('cnt-'+u.id.replace(/\./g,'_')).textContent=n+'/'+s.length});
+  $('selcount').textContent=all+' SP dipilih';
+  if(typeof jsuRender==='function'&&$('o-jsu')&&$('o-jsu').checked)jsuRender();
+}
+/* ===== JSU: bilangan item tepat bagi setiap SP, dengan aras mudah / sederhana / sukar ===== */
+const JT=[['mcqm','Objektif mudah'],['mcqs','Objektif sederhana'],['mcqk','Objektif sukar'],['pic','Bergambar'],['tf','Betul / Salah'],['fill','Isian']];
+const jv={};
+const selKeys=()=>ORDER.filter(k=>{const e=tree.querySelector('.sc[value="'+k+'"]');return e&&e.checked});
+const avail=(k,t)=>{const s=SPI[k],u=UN[s.unit];
+  if(t.slice(0,3)==='mcq'){const l=t.slice(3);return poolFor(k).filter(x=>x.lv===l).length}
+  if(t==='pic')return u.p.filter(x=>x[0]===s.i&&window.ART&&ART[x[1]]).length;
+  return u.f.filter(x=>x[0]===s.i).length};
+const gv=(k,t)=>+(jv[k]&&jv[k][t])||0;
+function jsuSums(){const ks=selKeys(),s={mcqm:0,mcqs:0,mcqk:0,pic:0,tf:0,fill:0};ks.forEach(k=>JT.forEach(t=>{s[t[0]]+=gv(k,t[0])}));s.mcq=s.mcqm+s.mcqs+s.mcqk;return s}
+function jsuTotals(){const s=jsuSums();['mcq','pic','tf','fill'].forEach(t=>{$('n-'+t).value=s[t]});JT.forEach(t=>{const e=$('jt-'+t[0]);if(e)e.textContent=s[t[0]]});
+  const all=s.mcq+s.pic+s.tf+s.fill,m=s.mcqm+s.pic+s.tf,sd=s.mcqs+s.fill,sk=s.mcqk,p=x=>all?Math.round(x*100/all)+'%':'0%';
+  $('jsu-sum').textContent='Jumlah item: '+all+' ('+s.mcq+' objektif, '+s.pic+' bergambar, '+s.tf+' betul/salah, '+s.fill+' isian). Aras: mudah '+m+' ('+p(m)+'), sederhana '+sd+' ('+p(sd)+'), sukar '+sk+' ('+p(sk)+').'}
+function jsuRender(){
+  if(!$('o-jsu').checked)return;
+  const ks=selKeys();const tb=$('jsu-tbl');
+  if(!ks.length){tb.innerHTML='';$('jsu-sum').textContent='Pilih SP di sebelah kanan.';return}
+  tb.innerHTML='<thead><tr><th>SP</th><th>Standard Pembelajaran</th>'+JT.map(t=>'<th>'+t[1]+'</th>').join('')+'</tr></thead><tbody>'+ks.map(k=>{
+    const s=SPI[k];
+    return '<tr><td>'+s.code+'</td><td class="s">'+esc(s.text)+'</td>'+JT.map(t=>{const m=avail(k,t[0]);
+      return '<td><input type="number" min="0" max="'+m+'" data-k="'+k+'" data-t="'+t[0]+'" value="'+Math.min(gv(k,t[0]),m)+'"'+(m?'':' disabled')+' aria-label="'+t[1]+' '+s.code+'"><small>maks '+m+'</small></td>'}).join('')+'</tr>'}).join('')+'</tbody><tfoot><tr><td colspan="2">Jumlah</td>'+JT.map(t=>'<td id="jt-'+t[0]+'">0</td>').join('')+'</tr></tfoot>';
+  jsuTotals()}
+$('jsu-tbl').addEventListener('input',e=>{const t=e.target;if(!t.dataset.k)return;
+  const m=+t.max;const v=Math.max(0,Math.min(m,parseInt(t.value,10)||0));jv[t.dataset.k]=jv[t.dataset.k]||{};jv[t.dataset.k][t.dataset.t]=v;jsuTotals()});
+$('jsu-tbl').addEventListener('change',e=>{const t=e.target;if(t.dataset.k)t.value=gv(t.dataset.k,t.dataset.t)});
+$('b-jsu-0').onclick=()=>{selKeys().forEach(k=>{jv[k]={}});jsuRender()};
+function autoJsu(N){
+  const ks=selKeys();if(!ks.length)return 'Pilih sekurang-kurangnya satu SP dahulu.';
+  const rd=id=>Math.max(0,parseInt($(id).value,10)||0);
+  const cap={};JT.forEach(t=>{cap[t[0]]={tot:0};ks.forEach(k=>{const m=avail(k,t[0]);cap[t[0]][k]=m;cap[t[0]].tot+=m})});
+  /* 1. bilangan setiap bahagian (baki terbesar) */
+  const r={mcq:rd('r-mcq'),pic:rd('r-pic'),tf:rd('r-tf'),fill:rd('r-fill')};let rs=r.mcq+r.pic+r.tf+r.fill;
+  if(!rs){r.mcq=60;r.pic=10;r.tf=10;r.fill=20;rs=100}
+  const secs=['mcq','pic','tf','fill'],tg={};let used=0;const rem=[];
+  secs.forEach(t=>{const x=N*r[t]/rs;tg[t]=Math.floor(x);used+=tg[t];rem.push([x-tg[t],t])});
+  rem.sort((a,b)=>b[0]-a[0]);for(let i=0;used<N;i++,used++)tg[rem[i%4][1]]++;
+  const capT={mcq:cap.mcqm.tot+cap.mcqs.tot+cap.mcqk.tot,pic:cap.pic.tot,tf:cap.tf.tot,fill:cap.fill.tot};
+  let over=0;secs.forEach(t=>{const c=Math.min(tg[t],capT[t]);over+=tg[t]-c;tg[t]=c});
+  ['mcq','fill','tf','pic'].forEach(t=>{if(over>0){const m=Math.min(capT[t]-tg[t],over);tg[t]+=m;over-=m}});
+  /* 2. aras: pic dan B/S = mudah, isian = sederhana; objektif mengisi baki sasaran aras */
+  const ar={m:rd('r-m'),s:rd('r-s'),k:rd('r-k')};let as=ar.m+ar.s+ar.k;if(!as){ar.m=50;ar.s=30;ar.k=20;as=100}
+  const T={m:N*ar.m/as,s:N*ar.s/as,k:N*ar.k/as};
+  const want={m:Math.max(0,T.m-tg.pic-tg.tf),s:Math.max(0,T.s-tg.fill),k:T.k};
+  let ws=want.m+want.s+want.k;if(!ws){want.m=1;ws=1}
+  const ml={m:0,s:0,k:0};let mu=0;const mr=[];
+  ['m','s','k'].forEach(l=>{const x=tg.mcq*want[l]/ws;ml[l]=Math.floor(x);mu+=ml[l];mr.push([x-ml[l],l])});
+  mr.sort((a,b)=>b[0]-a[0]);for(let i=0;mu<tg.mcq;i++,mu++)ml[mr[i%3][1]]++;
+  let ov2=0;['m','s','k'].forEach(l=>{const c=Math.min(ml[l],cap['mcq'+l].tot);ov2+=ml[l]-c;ml[l]=c});
+  ['s','m','k'].forEach(l=>{if(ov2>0){const m=Math.min(cap['mcq'+l].tot-ml[l],ov2);ml[l]+=m;ov2-=m}});
+  const tgt={mcqm:ml.m,mcqs:ml.s,mcqk:ml.k,pic:tg.pic,tf:tg.tf,fill:tg.fill};
+  /* 3. agih sama rata kepada SP */
+  ks.forEach(k=>{jv[k]={mcqm:0,mcqs:0,mcqk:0,pic:0,tf:0,fill:0}});
+  JT.forEach(t=>{let left=tgt[t[0]],prog=true;while(left>0&&prog){prog=false;for(const k of ks){if(left<=0)break;if(jv[k][t[0]]<cap[t[0]][k]){jv[k][t[0]]++;left--;prog=true}}}});
+  jsuRender();
+  const s=jsuSums(),got=s.mcq+s.pic+s.tf+s.fill;
+  return 'JSU ditentukan: '+s.mcq+' objektif ('+s.mcqm+' mudah, '+s.mcqs+' sederhana, '+s.mcqk+' sukar), '+s.pic+' bergambar, '+s.tf+' betul/salah, '+s.fill+' isian = '+got+' soalan bagi '+ks.length+' SP.'+(got<N?' Bank soalan bagi topik ini hanya cukup untuk '+got+' soalan. Pilih lebih banyak topik untuk '+N+'.':'');
+}
+$('b-jsu-eq').onclick=()=>{$('a-msg').textContent=autoJsu(Math.max(4,Math.min(200,parseInt($('a-n').value,10)||50)))};
+$('o-jsu').onchange=()=>{const on=$('o-jsu').checked;$('jsu-box').hidden=!on;if(on)$('b-jsu-eq').click()};
+$('b-auto').onclick=()=>{$('o-jsu').checked=true;$('jsu-box').hidden=false;
+  const N=Math.max(4,Math.min(200,parseInt($('a-n').value,10)||50));$('a-n').value=N;
+  $('a-msg').textContent=autoJsu(N)};
+tree.addEventListener('click',e=>{if(e.target.classList.contains('uc'))e.stopPropagation()});
+tree.addEventListener('change',e=>{const t=e.target;
+  if(t.classList.contains('uc'))tree.querySelectorAll('.sc[data-u="'+t.dataset.u+'"]').forEach(x=>x.checked=t.checked);
+  sync()});
+$('b-all').onclick=()=>{tree.querySelectorAll('.tj:not([hidden]) .sc').forEach(x=>x.checked=true);sync()};
+$('b-none').onclick=()=>{tree.querySelectorAll('.sc').forEach(x=>x.checked=false);sync()};
+
+function setYear(y){
+  document.querySelectorAll('#years .tab').forEach(b=>b.setAttribute('aria-selected',String(+b.dataset.y===y)));
+  tree.querySelectorAll('.tj').forEach(sec=>{sec.hidden=(+sec.dataset.y!==y)});
+  tree.querySelectorAll('.sc').forEach(x=>x.checked=false);
+  const first=DATA.find(u=>u.y===y);
+  tree.querySelectorAll('details.un').forEach(d=>{d.open=(d.dataset.u===first.id)});
+  tree.querySelectorAll('.sc[data-u="'+first.id+'"]').forEach(x=>x.checked=true);
+  sync();gen.seed=0;gen(true);
+}
+document.querySelectorAll('#years .tab').forEach(b=>b.onclick=()=>setYear(+b.dataset.y));
+const cnt=id=>Math.max(0,Math.min(+$(id).max,parseInt($(id).value,10)||0));
+let last=null;
+function jawiize(html){
+  const box=document.createElement('div');box.innerHTML=html;
+  const w=document.createTreeWalker(box,NodeFilter.SHOW_TEXT);const nodes=[];while(w.nextNode())nodes.push(w.currentNode);
+  const h1=box.querySelector('h1');
+  nodes.forEach(n=>{const p=n.parentElement;if(!p)return;
+    if(p.closest('.jw,.tag')||p===h1||(h1&&h1.contains(n)))return;
+    const t=n.nodeValue;if(!/[A-Za-z]/.test(t))return;
+    if(/^\s*\d\.[A-Z]+\d+(\.\d+)?\s*$/.test(t))return;
+    n.nodeValue=window.rumiToJawi(t)});
+  const note=document.createElement('div');note.className='jmnote';note.textContent='Draf Jawi automatik. Guru perlu menyemak ejaan sebelum diedarkan.';
+  box.insertBefore(note,box.firstChild);
+  return box.innerHTML}
+function gen(newSeed){
+  const sps=new Set([...tree.querySelectorAll('.sc:checked')].map(e=>e.value));
+  if(!sps.size){$('status').textContent='Pilih sekurang-kurangnya satu Standard Pembelajaran di sebelah kanan.';return}
+  if(newSeed||!gen.seed)gen.seed=Date.now()%2147483647;
+  const c={sps,seed:gen.seed,school:$('i-school').value.trim(),guru:$('i-guru').value.trim(),kelas:$('i-kelas').value.trim(),minggu:$('i-minggu').value.trim(),extra:$('i-extra').value,
+    n:{mcq:cnt('n-mcq'),pic:cnt('n-pic'),tf:cnt('n-tf'),fill:cnt('n-fill'),match:cnt('n-match'),pm:cnt('n-pm'),jawi:cnt('n-jawi'),short:cnt('n-short'),kbat:cnt('n-kbat')},level:$('level').value,bank:$('o-bank').checked,tag:$('o-tag').checked};
+  if($('o-jsu').checked){const j={};let tot=0;[...sps].forEach(k=>{j[k]={};JT.forEach(t=>{const q=Math.min(gv(k,t[0]),avail(k,t[0]));j[k][t[0]]=q;tot+=q})});
+    if(!tot){$('status').textContent='JSU: isi sekurang-kurangnya satu item bagi SP yang dipilih.';return}
+    c.jsu=j;['match','pm','jawi','short','kbat'].forEach(t=>{c.n[t]=0;$('n-'+t).value=0});const s=jsuSums();c.n.mcq=s.mcq;c.n.pic=s.pic;c.n.tf=s.tf;c.n.fill=s.fill}
+  const r=build(c);last=r;r.jawi=$('o-jawi').checked;
+  if(r.jawi&&typeof jawiize==='function'){r.sheet=jawiize(r.sheet);r.key=jawiize(r.key)}
+  $('sheet').innerHTML=r.sheet;$('key').innerHTML=r.key;
+  const bw=$('o-bw').checked;$('sheet').classList.toggle('bw',bw);$('key').classList.toggle('bw',bw);
+  ['sheet','key'].forEach(i=>{$(i).style.fontFamily=r.jawi?'':$('f-font').value;$(i).style.fontSize=$('f-size').value;$(i).classList.toggle('jm',!!r.jawi);if(r.jawi)$(i).setAttribute('dir','rtl');else $(i).removeAttribute('dir')});
+  $('status').textContent=r.num+' soalan, '+r.total+' markah. SP dilitupi: '+r.covered+' daripada '+r.sel+'.'+(r.notes.length?' '+r.notes.join(' '):'');
+}
+$('b-gen').onclick=()=>gen(false);
+$('b-reshuffle').onclick=()=>gen(true);
+$('f-font').onchange=$('f-size').onchange=()=>{if(last)gen(false)};
+$('o-bw').onchange=()=>{const bw=$('o-bw').checked;$('sheet').classList.toggle('bw',bw);$('key').classList.toggle('bw',bw)};
+
+var tab=function(which){const s=which==='sheet';$('sheet').hidden=!s;$('key').hidden=s;$('t-sheet').setAttribute('aria-selected',s);$('t-key').setAttribute('aria-selected',!s)};
+$('t-sheet').onclick=()=>tab('sheet');$('t-key').onclick=()=>tab('key');
+
+$('b-copy').onclick=async()=>{
+  const el=$('sheet').hidden?$('key'):$('sheet');
+  try{await navigator.clipboard.writeText(el.innerText);$('msg').textContent='Teks disalin (ilustrasi tidak turut disalin). Tampal dalam Word atau Google Docs.'}
+  catch(e){$('msg').textContent='Salinan ditolak oleh pelayar ini. Gunakan butang muat turun untuk versi bergambar.'}
+};
+
+let dl=null;
+(async()=>{try{if(typeof claude!=='undefined'&&claude.use){dl=await claude.use('downloads')}}catch(e){dl=null}
+  if(dl){$('b-dl').hidden=false;$('b-pdf').hidden=false}})();
+$('b-dl').onclick=async()=>{
+  if(!dl||!last)return;
+  const css=$('wscss').textContent;const bw=$('o-bw').checked?' bw':'';
+  const doc='<!DOCTYPE html><html lang="ms"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Lembaran Kerja Pendidikan Islam Tahun '+last.yr+'</title><link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet"><style>'+window.FONTCSS+css+
+   'body{margin:0;background:#e9e9e9;padding:14px}.bar{max-width:794px;margin:0 auto 12px;display:flex;gap:8px;flex-wrap:wrap;font-family:Arial,sans-serif}.bar button{padding:9px 14px;font-size:14px;cursor:pointer}.ws{margin-bottom:24px}@page{size:A4;margin:14mm}@media print{.bar{display:none}body{background:#fff;padding:0}.ws{margin:0;padding:0}body.s #key{display:none}body.k #sheet{display:none}}</style></head><body class="s"><div class="bar"><button onclick="document.body.className=\'s\';window.print()">Cetak lembaran murid</button><button onclick="document.body.className=\'k\';window.print()">Cetak skema jawapan</button></div><div id="sheet" class="ws'+bw+(last.jawi?' jm':'')+'" style="'+(last.jawi?'':'font-family:'+$('f-font').value+';')+'font-size:'+$('f-size').value+'"'+(last.jawi?' dir="rtl"':'')+'>'+last.sheet+'</div><div id="key" class="ws'+bw+(last.jawi?' jm':'')+'" style="'+(last.jawi?'':'font-family:'+$('f-font').value+';')+'font-size:'+$('f-size').value+'"'+(last.jawi?' dir="rtl"':'')+'>'+last.key+'</div></body></html>';
+  try{await dl.save({filename:'lembaran-kerja-pendidikan-islam-tahun'+last.yr+'.html',data:doc});$('msg').textContent='Fail disimpan. Buka dalam pelayar dan tekan butang cetak.'}
+  catch(e){$('msg').textContent=(e&&e.code==='declined')?'Muat turun dibatalkan.':'Muat turun tidak tersedia di sini. Gunakan Salin teks.'}
+};
+
+
+/* ===== Jana PDF (tanpa pustaka): render HTML -> imej -> halaman PDF A4 ===== */
+const FB="Arial,'Segoe UI',Helvetica,sans-serif",FJ="'Noto Naskh Arabic','Geeza Pro','Segoe UI',Arial,serif";
+function u8(str){const a=new Uint8Array(str.length);for(let i=0;i<str.length;i++)a[i]=str.charCodeAt(i)&255;return a}
+function b64(d){const bin=atob(d.split(',')[1]);const a=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)a[i]=bin.charCodeAt(i);return a}
+async function makePdf(srcEl){
+  const W=740;
+  const host=document.createElement('div');host.style.cssText='position:absolute;left:-10000px;top:0;width:'+W+'px;';
+  const clone=srcEl.cloneNode(true);clone.removeAttribute('id');clone.hidden=false;
+  clone.style.cssText='width:'+W+'px;max-width:none;padding:0;border:0;box-shadow:none;margin:0;font-family:'+(srcEl.classList.contains('jm')?FJ:(srcEl.style.fontFamily||FB))+';font-size:'+(srcEl.style.fontSize||'14.5px')+';background:#fff';
+  clone.querySelectorAll('.jw').forEach(e=>e.style.fontFamily=FJ);
+  host.appendChild(clone);document.body.appendChild(host);
+  try{
+    const H=clone.scrollHeight;
+    const blocks=[...clone.children].map(e=>({t:e.offsetTop,b:e.offsetTop+e.offsetHeight,h:e.tagName==='H2'}));
+    const xml=new XMLSerializer().serializeToString(clone);
+    const svg='<svg xmlns="http://www.w3.org/2000/svg" width="'+W+'" height="'+H+'"><foreignObject width="100%" height="100%"><style>'+window.FONTCSS+$('wscss').textContent.replace(/\.ws\b/g,'.ws')+'.ws .jw{font-family:'+FJ+'}</style>'+xml+'</foreignObject></svg>';
+    const img=new Image();
+    await new Promise((ok,no)=>{img.onload=ok;img.onerror=()=>no(new Error('render'));img.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg)});
+    const S=2;const cv=document.createElement('canvas');cv.width=W*S;cv.height=H*S;
+    const cx=cv.getContext('2d');cx.fillStyle='#fff';cx.fillRect(0,0,cv.width,cv.height);cx.drawImage(img,0,0,W*S,H*S);
+    const cap=Math.floor((842-80)/515*W);
+    const cuts=[0];let start=0;
+    for(let i=0;i<blocks.length;i++){
+      const bl=blocks[i];
+      if(bl.b-start>cap){
+        let brk=bl.t;
+        if(bl.h||blocks[i-1]&&blocks[i-1].h){/* jangan tinggalkan tajuk bahagian keseorangan */
+          let j=i-(bl.h?0:1);brk=blocks[j].t}
+        if(brk-start<cap*0.3)brk=Math.min(start+cap,bl.t>start?bl.t:start+cap);
+        while(bl.b-brk>cap&&false){}
+        cuts.push(brk);start=brk;
+        while(bl.b-start>cap){start+=cap;cuts.push(start)}
+      }
+    }
+    cuts.push(H);
+    const pages=[];
+    for(let i=0;i<cuts.length-1;i++){
+      const y0=cuts[i],y1=cuts[i+1];if(y1-y0<2)continue;
+      const c2=document.createElement('canvas');c2.width=W*S;c2.height=Math.round((y1-y0)*S);
+      const x2=c2.getContext('2d');x2.fillStyle='#fff';x2.fillRect(0,0,c2.width,c2.height);
+      x2.drawImage(cv,0,y0*S,W*S,(y1-y0)*S,0,0,W*S,(y1-y0)*S);
+      pages.push({d:b64(c2.toDataURL('image/jpeg',0.9)),w:c2.width,h:c2.height});
+    }
+    return buildPdf(pages);
+  }finally{document.body.removeChild(host)}
+}
+function buildPdf(pages){
+  const parts=[];let len=0;const offs=[];
+  const push=x=>{const a=typeof x==='string'?u8(x):x;parts.push(a);len+=a.length};
+  const obj=(n,body)=>{offs[n]=len;push(n+' 0 obj\n'+body+'\nendobj\n')};
+  push('%PDF-1.4\n');
+  const N=pages.length;
+  obj(1,'<< /Type /Catalog /Pages 2 0 R >>');
+  obj(2,'<< /Type /Pages /Count '+N+' /Kids ['+pages.map((_,i)=>(3+i*3)+' 0 R').join(' ')+'] >>');
+  pages.forEach((p,i)=>{
+    const pg=3+i*3,im=pg+1,ct=pg+2;
+    const w=515,h=+(p.h/p.w*515).toFixed(2);
+    obj(pg,'<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /XObject << /Im0 '+im+' 0 R >> >> /Contents '+ct+' 0 R >>');
+    offs[im]=len;push(im+' 0 obj\n<< /Type /XObject /Subtype /Image /Width '+p.w+' /Height '+p.h+' /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length '+p.d.length+' >>\nstream\n');push(p.d);push('\nendstream\nendobj\n');
+    const cs='q '+w+' 0 0 '+h+' 40 '+(842-40-h).toFixed(2)+' cm /Im0 Do Q';
+    obj(ct,'<< /Length '+cs.length+' >>\nstream\n'+cs+'\nendstream');
+  });
+  const total=3+N*3;const xr=len;
+  let x='xref\n0 '+total+'\n0000000000 65535 f \n';
+  for(let n=1;n<total;n++)x+=String(offs[n]).padStart(10,'0')+' 00000 n \n';
+  push(x+'trailer\n<< /Size '+total+' /Root 1 0 R >>\nstartxref\n'+xr+'\n%%EOF');
+  const out=new Uint8Array(len);let o=0;parts.forEach(a=>{out.set(a,o);o+=a.length});
+  return out;
+}
+$('b-pdf').onclick=async()=>{
+  if(!dl||!last)return;
+  const isKey=!$('key').hidden;
+  $('msg').textContent='Menjana PDF...';
+  try{
+    const bytes=await makePdf(isKey?$('key'):$('sheet'));
+    const name='lembaran-kerja-pendidikan-islam-tahun'+last.yr+(isKey?'-skema':'')+'.pdf';
+    try{await dl.save({filename:name,data:new Blob([bytes],{type:'application/pdf'})})}
+    catch(e1){if(e1&&e1.code==='declined')throw e1;await dl.save({filename:name,data:bytes})}
+    $('msg').textContent='PDF disimpan ('+(isKey?'skema jawapan':'lembaran murid')+').';
+  }catch(e){$('msg').textContent=(e&&e.code==='declined')?'Muat turun dibatalkan.':'PDF tidak dapat dijana di pelayar ini. Gunakan Muat turun (sedia cetak) dan pilih Simpan sebagai PDF semasa mencetak.'}
+};
+function pdfLabel(){$('b-pdf').textContent=$('key').hidden?'Jana PDF lembaran murid':'Jana PDF skema jawapan'}
+
+const _t=tab;$('t-sheet').onclick=()=>{_t('sheet');pdfLabel()};$('t-key').onclick=()=>{_t('key');pdfLabel()};
+setYear(1);pdfLabel();
+})();
+</script>
+</body>
+</html>
